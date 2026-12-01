@@ -1,4 +1,5 @@
-Script-wrapper for FFmpeg for hardware accelerated trimming of videos
+Script-wrapper for FFmpeg for hardware accelerated trimming of videos, you only need to type in 3 things
+![](./showcase.png)
 ## thunar setup
 Edit -> Configure custom actions... -> `+`\
 in Appearance Condition tab check Video Files
@@ -12,7 +13,7 @@ kitty -d %d ~/Documents/scripts/ffmpeg_wrapper.sh \"%n\"
 ```
 where `kitty` is my terminal and `~/Documents/scripts/ffmpeg_wrapper.sh` is the location of the script. It should work as is with floating window managers like the one in KDE.
 
-However in Hyprland I want it to float and appear in a random shape, so the way to do it is through dispatchers
+However in Hyprland I want it to float and not appear in a random shape, so the way to do it is through dispatchers
 ```sh
 hyprctl dispatch 'hl.dsp.exec_cmd("kitty -d %d ~/Documents/scripts/ffmpeg_wrapper.sh \"%n\"", { float = true, size = {800, 600} })' 
 ```
